@@ -1,0 +1,18 @@
+digraph "C:/Projekty/Azure Functions/SolarPanelControler-kopie/SolarPanelController"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  compound=true
+  subgraph clusterdir_9593530e1649e4a71f53a606a5db68bc {
+    graph [ bgcolor="#edf0f7", pencolor="grey50", style="filled,dashed,", label="SolarPanelControler-kopie", fontname="Helvetica", fontsize="10", URL="dir_9593530e1649e4a71f53a606a5db68bc.html"]
+  subgraph clusterdir_3b928f38a9ce037cf5c9a316c36f6f2a {
+    graph [ bgcolor="#edf0f7", pencolor="grey25", style="filled,bold,", label="", fontname="Helvetica", fontsize="10", URL="dir_3b928f38a9ce037cf5c9a316c36f6f2a.html"]
+    dir_3b928f38a9ce037cf5c9a316c36f6f2a [shape=plaintext, label="SolarPanelController"];
+  dir_8c0b4798f7d7a6ceb1d60955a877149e [shape=box, label="Data", style="filled,", fillcolor="#a2b4d6", color="grey25", URL="dir_8c0b4798f7d7a6ceb1d60955a877149e.html"];
+  dir_7116c8a1719c0123df83434d4bef02a9 [shape=box, label="Managers", style="filled,", fillcolor="#a2b4d6", color="grey25", URL="dir_7116c8a1719c0123df83434d4bef02a9.html"];
+  dir_16015738e583315bd406bc4c21fcdad2 [shape=box, label="obj", style="filled,", fillcolor="#a2b4d6", color="grey25", URL="dir_16015738e583315bd406bc4c21fcdad2.html"];
+  dir_17d77f18beb27321742e9896bdf1578d [shape=box, label="Servicies", style="filled,", fillcolor="#a2b4d6", color="grey25", URL="dir_17d77f18beb27321742e9896bdf1578d.html"];
+  }
+  }
+}

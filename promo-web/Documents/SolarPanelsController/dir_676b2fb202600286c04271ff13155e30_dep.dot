@@ -1,0 +1,11 @@
+digraph "C:/Projekty/Azure Functions/SolarPanelControler-kopie/SolarPanelController/obj/Debug/net6.0"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  compound=true
+  subgraph clusterdir_b5725a151f8203249186f459fffae166 {
+    graph [ bgcolor="#edf0f7", pencolor="grey50", style="filled,dashed,", label="Debug", fontname="Helvetica", fontsize="10", URL="dir_b5725a151f8203249186f459fffae166.html"]
+  dir_676b2fb202600286c04271ff13155e30 [shape=box, label="net6.0", style="filled,bold,", fillcolor="#edf0f7", color="grey25", URL="dir_676b2fb202600286c04271ff13155e30.html"];
+  }
+}

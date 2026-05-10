@@ -1,0 +1,15 @@
+digraph "C:/Projekty/Azure Functions"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  compound=true
+  subgraph clusterdir_bd9c2572c711f7dfb950a97968c64b12 {
+    graph [ bgcolor="#edf0f7", pencolor="grey25", style="filled,dashed,", label="Projekty", fontname="Helvetica", fontsize="10", URL="dir_bd9c2572c711f7dfb950a97968c64b12.html"]
+  subgraph clusterdir_a0c1ad4c26b1dbf6d595a3fcbbc8c37d {
+    graph [ bgcolor="#edf0f7", pencolor="grey25", style="filled,bold,", label="", fontname="Helvetica", fontsize="10", URL="dir_a0c1ad4c26b1dbf6d595a3fcbbc8c37d.html"]
+    dir_a0c1ad4c26b1dbf6d595a3fcbbc8c37d [shape=plaintext, label="Azure Functions"];
+  dir_9593530e1649e4a71f53a606a5db68bc [shape=box, label="SolarPanelControler-kopie", style="filled,", fillcolor="#a2b4d6", color="grey25", URL="dir_9593530e1649e4a71f53a606a5db68bc.html"];
+  }
+  }
+}
